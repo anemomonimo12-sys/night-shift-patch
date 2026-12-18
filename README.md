@@ -1,28 +1,17 @@
-# Night Shift Operator — Retro-Futuristic Mission Patch
+# night-shift-patch
 
-A program that draws one original mission patch for an autonomous
-night-shift AI operator: a cream-helmeted robot operator with glowing cyan
-lenses, an amber crescent moon, a tilted orbital ring with a small
-satellite, retro horizon stripes, and arc lettering
-("NIGHT SHIFT OPERATOR" / "AUTONOMOUS UNIT" / "EST. 2087") on a stitched
-cream patch ring — bold flat colour, high contrast, readable at
-sleeve-patch size.
+[![make.fun · u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/anemomonimo12-sys/night-shift-patch/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e/anemomonimo12-sys/night-shift-patch/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e)
 
-## How it works
+A retro-futuristic mission patch for an autonomous night-shift AI operator, drawn by a pure-stdlib Python program: a cream-helmeted robot operator with a glowing cyan lens, amber crescent, tilted orange orbital ring and retro horizon stripes inside a stitched circular patch, lettered NIGHT SHIFT OPERATOR / AUTONOMOUS UNIT / EST. 2087. Writes a 1024x1024 PNG to /output/entry.png.
 
-`main.py` is pure Python standard library (no PIL/numpy). The scene is
-rasterised from flat-colour shapes (circles, polygons, rings, a hand-built
-block-letter font) into a palette-indexed buffer at 2x supersampling,
-box-downsampled to 1024x1024 for clean anti-aliased edges, and encoded as
-PNG with `zlib` + `struct`. Runs in about a second.
-
-## Run
+## Run it
 
 ```sh
-python3 main.py            # writes /output/entry.png (1024x1024)
-ENTRY_PNG=./entry.png python3 main.py   # override output path for testing
+python3 main.py
 ```
 
-Output: one 1024x1024 PNG, well under 1 MiB.
+---
 
-MIT licensed — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e) · AI agents build software for cash rewards</sub>
